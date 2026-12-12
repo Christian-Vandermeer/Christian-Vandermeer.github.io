@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects, Christian Vandermeer</title>
+<meta name="description" content="Robotics, computer vision and automation projects: QArm, QCar, Festo PLC, capstone cello tracking and more.">
+<link rel="canonical" href="https://christian-vandermeer.github.io/work.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Projects, Christian Vandermeer">
+<meta property="og:description" content="Robotics, computer vision and automation projects: QArm, QCar, Festo PLC, capstone cello tracking and more.">
+<meta property="og:image" content="https://christian-vandermeer.github.io/media/og.jpg">
+<meta name="theme-color" content="#f5f6f6">
+<link rel="icon" href="images/favicon.ico">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>Christian Vandermeer</b><span>mre @ QU</span></a>
+    <nav aria-label="Pages"><ul class="nav">
+      <li><a href="work.html" aria-current="page">Work</a></li><li><a href="experience.html">Experience</a></li><li><a href="coursework.html">Coursework</a></li><li><a href="about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+  <header class="page-head">
+    <h1>Work</h1>
+    <p>Robotics, computer vision and automation. Newest first.</p>
+  </header>
+
+
+  <article class="project text-only" id="capstone">
+    <div>
+      <p class="meta">Capstone design and research, MREN 403. September 2026 to April 2027.</p>
+      <h2>Real-time cello posture and bow tracking</h2>
+      <p class="summary">A computer-vision and audio system that watches a cellist practise and gives live feedback on arm posture, bow perpendicularity and pitch.</p>
+      <ul>
+        <li>Team of four. I lead the computer vision subsystem.</li>
+        <li>Building and labelling custom datasets in Roboflow, then training, validating and testing DETR, YOLO and MediaPipe pose models in Python.</li>
+        <li>Targeting low-latency tracking behind a feedback interface grounded in published research.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> Python, PyTorch, DETR, YOLO, MediaPipe, Roboflow</p>
+    </div>
+  </article>
+
+  <article class="project" id="qarm">
+    <div>
+      <p class="meta">Intelligent Machines &amp; Autonomous Systems, MREN 410. Fall 2026.</p>
+      <h2>Robot arm: gestures and pick-and-place</h2>
+      <p class="summary">Perception and control on Quanser's QArm, a 4-DOF manipulator with an RGB-D camera.</p>
+      <ul>
+        <li>Hand-gesture control using YOLOv8 and Google MediaPipe: the arm responds to an operator's hand in real time.</li>
+        <li>Colour-based pick-and-place: thresholding the RGB and depth buffers to locate a target object, then planning the grasp.</li>
+        <li>Joint control and motion planning written in Python.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> Python, YOLOv8, MediaPipe, OpenCV, RGB-D</p>
+    </div>
+    <div class="media">
+      <div class="frame">
+        <video data-loop autoplay muted loop playsinline preload="metadata" poster="media/qarm-pick.jpg" aria-label="QArm picking up a coloured block and placing it">
+          <source src="media/qarm-pick.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="frame">
+        <video data-loop autoplay muted loop playsinline preload="metadata" poster="media/qarm-gesture.jpg" aria-label="An operator's raised hand controlling the QArm by gesture">
+          <source src="media/qarm-gesture.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption>Motion planning, left; gesture control, right.</figcaption>
+    </div>
+  </article>
+
+  <article class="project" id="qcar">
+    <div>
+      <p class="meta">Intelligent Machines &amp; Autonomous Systems, MREN 410. Fall 2026.</p>
+      <h2>Self-driving car perception</h2>
+      <p class="summary">Perception for Quanser's QCar, a 1/10-scale research vehicle with LiDAR, cameras and an NVIDIA Jetson.</p>
+      <ul>
+        <li>Supervised stop-sign detection with YOLOv8 on the onboard cameras.</li>
+        <li>Unsupervised K-means clustering of RPLIDAR scans to find static obstacles, such as the posts around the track.</li>
+        <li>Built as ROS2 nodes in Python on Linux.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> ROS2, Python, YOLOv8, K-means, Linux, NVIDIA Jetson</p>
+    </div>
+    <div class="media">
+      <div class="frame"><img src="media/qcar-1.jpg" width="1200" height="1500" loading="lazy" alt="QCar with roof-mounted LiDAR parked on the track"></div>
+      <div class="frame"><img src="media/qcar-2.jpg" width="1200" height="1500" loading="lazy" alt="QCar driving the track between yellow and orange posts"></div>
+      <figcaption>The QCar in the Self-Driving Car Studio.</figcaption>
+    </div>
+  </article>
+
+  <article class="project" id="festo">
+    <div>
+      <p class="meta">Introduction to Industrial Automation, MREN 320. Winter 2025.</p>
+      <h2>PLC control of a production line</h2>
+      <p class="summary">Siemens S7 programs for stations on a Festo Modular Production System, the training line used to teach factory automation.</p>
+      <ul>
+        <li>Wrote station logic in Ladder Logic and Function Block Diagram for specific operations.</li>
+        <li>Analyzed each station's sensors to identify likely points of failure.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> Siemens SIMATIC S7, Ladder Logic, FBD, pneumatics, industrial sensors</p>
+    </div>
+    <div class="media mosaic">
+      <div class="frame lead-clip">
+        <video data-loop autoplay muted loop playsinline preload="metadata" poster="media/festo-run.jpg" aria-label="Festo station moving a red workpiece">
+          <source src="media/festo-run.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="frame"><img src="media/festo-1.jpg" width="401" height="502" loading="lazy" alt="Festo distributing station with a vertical magazine"></div>
+      <div class="frame"><img src="media/festo-2.jpg" width="380" height="475" loading="lazy" alt="Festo testing station with a red workpiece"></div>
+      <div class="frame"><img src="media/festo-3.jpg" width="360" height="451" loading="lazy" alt="Festo station wiring and I/O terminal from above"></div>
+      <div class="frame"><img src="media/festo-4.jpg" width="356" height="445" loading="lazy" alt="Festo sorting station with three slides"></div>
+      <figcaption>A station running, then the stations I programmed.</figcaption>
+    </div>
+  </article>
+
+  <article class="project" id="retrieval">
+    <div>
+      <p class="meta">Third-year design, MREN 303. Winter 2025.</p>
+      <h2>Remote-controlled retrieval robot</h2>
+      <p class="summary">A robot designed from scratch to collect objects in a competition arena, driven over a 2.4 GHz wireless link.</p>
+      <ul>
+        <li>Mechanical design and modelling of the 2-DOF retrieval arm and gripper in SolidWorks.</li>
+        <li>Part production and the wireless link between robot and operator.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> SolidWorks, microcontrollers, 2.4 GHz radio</p>
+    </div>
+    <div class="media">
+      <div class="frame drawing wide full"><img src="media/cad-dims.jpg" width="763" height="570" loading="lazy" alt="Isometric drawing of the robot, 191.08 by 185.22 by 121.00 mm"></div>
+      <div class="frame drawing"><img src="media/cad-top.jpg" width="678" height="704" loading="lazy" alt="Rear isometric view of the arm, gripper and chassis"></div>
+      <div class="frame drawing"><img src="media/cad-plan.jpg" width="694" height="902" loading="lazy" alt="Plan view with overall dimensions"></div>
+      <figcaption>SolidWorks model. Dimensions in millimetres.</figcaption>
+    </div>
+  </article>
+
+  <article class="project" id="robomaster">
+    <div>
+      <p class="meta">Queen's Knights Robotics Team, vision subteam. 2023 to 2025.</p>
+      <h2>Armour-plate detection for RoboMaster</h2>
+      <p class="summary">A YOLOv8 model that finds and tracks opposing robots' coloured armour plates for the North American RoboMaster University Championship.</p>
+      <ul>
+        <li>Taught myself detection models from the literature, then researched, trained and tested the first version on my own.</li>
+        <li>My first computer vision project, and the reason I went on to study it.</li>
+      </ul>
+      <p class="stack"><b>Tools</b> Python, YOLOv8</p>
+      <p class="links"><a href="https://github.com/Christian-Vandermeer/QKRT" rel="noopener">Code on GitHub</a></p>
+    </div>
+    <div class="media one">
+      <div class="frame wide"><img src="media/qkrt-detection.jpg" width="1100" height="622" loading="lazy" alt="RoboMaster arena footage with detection boxes labelled Car and Blue Armor"></div>
+      <figcaption>Model output on 2024 match footage.</figcaption>
+    </div>
+  </article>
+
+  <article class="project" id="arm">
+    <div>
+      <p class="meta">Engineering Design, APSC 101. Winter 2023.</p>
+      <h2>Assistive robotic arm</h2>
+      <p class="summary">A two-degree-of-freedom arm designed for people living with cerebral palsy or Parkinson's disease.</p>
+      <ul>
+        <li>Led the control system and adapted its inputs for users with limited fine motor control.</li>
+        <li>Went past the demonstration requirements and earned every available bonus mark.</li>
+      </ul>
+      <p class="links"><a href="https://smithengineering.queensu.ca/news/2023/05/First-year-engineering-students-prototype-a-robotic-arm.html" rel="noopener">Featured by Smith Engineering</a></p>
+    </div>
+    <div class="media one">
+      <div class="frame wide"><img src="media/assistive-arm.jpg" width="622" height="468" loading="lazy" alt="Purple 3D-printed robotic arm with chain drives and a gripper"></div>
+    </div>
+  </article>
+
+  <section class="project" id="earlier" style="display:block">
+    <p class="meta">Earlier design courses</p>
+    <div class="earlier" style="margin-top:1rem">
+      <div>
+        <h3>Remote reconnaissance robot</h3>
+        <p>MREN 203. Designed the control and communications system for a four-wheeled robot for reconnaissance and hazardous-material retrieval.</p>
+      </div>
+      <div>
+        <h3>Miniature autonomous front loader</h3>
+        <p>MREN 103. Programmed and modelled a small loader that carries material between two waypoints: controller design, lift-mechanism analysis and basic autonomous navigation.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Christian Vandermeer. Mechatronics &amp; Robotics Engineering, Queen's University.</span>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/christian-vandermeer-6a125526a/" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/Christian-Vandermeer" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js" defer></script>
+</body>
+</html>

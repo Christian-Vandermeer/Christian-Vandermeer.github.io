@@ -1,0 +1,7 @@
+_review/
+images/_preview_portrait.jpg
+# Phone originals: too large for the repo; web copies live in media/
+images/drive-download-*/
+images/web/Headshot1.jpg
+images/web/Headshot1_Edit.jpg
+images/web/Headshot2.jpg
